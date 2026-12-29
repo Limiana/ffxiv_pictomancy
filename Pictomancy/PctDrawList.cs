@@ -4,6 +4,7 @@ using Pictomancy.DXDraw;
 using Pictomancy.ImGuiDraw;
 using System.Drawing;
 using System.Numerics;
+using Rectangle = System.Drawing.Rectangle;
 
 namespace Pictomancy;
 public class PctDrawList : IDisposable
